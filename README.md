@@ -12,14 +12,11 @@ say so, and installing next to the Linux you already have.
 
 Preview 3 is out → [nexus-core-davidosdas.netlify.app](https://nexus-core-davidosdas.netlify.app/)
 
-### Elsewhere
+## Elsewhere
 
-- 🌐 Portfolio: [davidosdas.netlify.app](https://davidosdas.netlify.app)
+- 🌐 Portfolio: [davidosdasofficial.netlify.app](https://davidosdasofficial.netlify.app)
 - ▶️ YouTube: [@DAVIDOSDAS](https://www.youtube.com/@DAVIDOSDAS)
-- 📸 Instagram: [@davidosdas](https://www.instagram.com/davidosdas/)
 - 🎵 TikTok: [@davidosdas](https://www.tiktok.com/@davidosdas)
 - 𝕏 X: [@DAVIDOSDAS](https://x.com/DAVIDOSDAS)
-- 💼 LinkedIn: [DAVIDOSDAS](https://www.linkedin.com/in/DAVIDOSDAS)
-
 
 DAVIDOSDAS is making a privacy world that can touch the real world.
