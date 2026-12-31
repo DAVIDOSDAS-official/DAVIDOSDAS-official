@@ -10,7 +10,7 @@ Fedora 44 with KDE Plasma or a light LXQt edition. Signed weekly images,
 an app store that tells you who packaged each app, updates only when you
 say so, and installing next to the Linux you already have.
 
-Preview 3 is out → [nexus-core-davidosdas.netlify.app](https://nexus-core-davidosdas.netlify.app/)
+Preview 5 is out → [nexus-core-davidosdas.netlify.app](https://nexus-core-davidosdas.netlify.app/)
 
 ## Elsewhere
 
